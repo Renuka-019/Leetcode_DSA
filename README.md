@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Renuka-019/Leetcode_DSA/tree/master/0231-power-of-two) |
 | [2235-add-two-integers](https://github.com/Renuka-019/Leetcode_DSA/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/Renuka-019/Leetcode_DSA/tree/master/2413-smallest-even-multiple) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Renuka-019/Leetcode_DSA/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Number Theory
 |  |
 | ------- |
