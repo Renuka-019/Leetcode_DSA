@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Renuka-019/Leetcode_DSA/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/Renuka-019/Leetcode_DSA/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/Renuka-019/Leetcode_DSA/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/Renuka-019/Leetcode_DSA/tree/master/0258-add-digits) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Renuka-019/Leetcode_DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Renuka-019/Leetcode_DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [2235-add-two-integers](https://github.com/Renuka-019/Leetcode_DSA/tree/master/2235-add-two-integers) |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Renuka-019/Leetcode_DSA/tree/master/0258-add-digits) |
 | [2413-smallest-even-multiple](https://github.com/Renuka-019/Leetcode_DSA/tree/master/2413-smallest-even-multiple) |
 ## Binary Search
 |  |
@@ -53,4 +55,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/Renuka-019/Leetcode_DSA/tree/master/0202-happy-number) |
+## Simulation
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/Renuka-019/Leetcode_DSA/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
